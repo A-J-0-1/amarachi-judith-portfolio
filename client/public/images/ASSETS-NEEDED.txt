@@ -1,0 +1,12 @@
+Portfolio images included in this package:
+- amarachi-portrait.jpg — hero portrait
+- diora-speaking.jpg — DIORA speaking/event photo
+- defi-futo-panel.jpg — public-speaking evidence
+- pnol-academy-networking.jpg — leadership academy networking photo
+- leadership-diploma.jpg — Executive Diploma in Leadership
+- leadership-award.jpg — Exceptional Leadership Award
+- client-review.jpg — Rise & Lead Conference client testimonial
+
+The FreelanceDAO and Graceplus case-study cards currently use the neutral portrait
+because no project-specific photos for those engagements were supplied. Replace
+those two image references in Home.tsx if you later provide matching project photos.
